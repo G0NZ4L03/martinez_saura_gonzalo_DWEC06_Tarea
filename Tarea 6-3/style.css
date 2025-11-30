@@ -1,0 +1,48 @@
+/* El bloque de Inputs y Botones */
+.entrada {
+    padding: 10px;
+    align-items: center;
+}
+
+/* Estilo de las casillas de texto */
+.inputs {
+    border-radius: 3px;
+}
+
+/* Estilo de los botones */
+.btns {
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btns:hover {
+    scale: 1.05;
+}
+
+/*El bloque de resultados (Las listas) */
+.resultado {
+    min-height: 200px;
+    display: flex;
+}
+
+.mensajes{
+    color: red;
+    font-weight: bold;
+}
+
+/* Estilo de las columnas (ul) */
+.nombre, .apellidos {
+    list-style: none; /* Quitamos los puntos negros de la lista */
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    min-width: 70px;    
+    font-weight: bold;
+}
+
+/* Los elementos de la lista (li) */
+.listaNombre, .listaApellido {
+    font-weight: 400;
+    padding: 2px;
+}
